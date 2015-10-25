@@ -6,6 +6,13 @@ Doubleclick to open and install R; you can accept all default settings.
 
 After installation is complete, there will be two 'R' icons on the desktop (i386, 64 bit), either one will work.
 
+### Quick test
+
+After clicking the icon to open the program type: `a = 1` or `a <- 1`
+R should answer with: `[1] 1`
+Now type: `a+3`
+R should answer with: `[1] 4`
+
 ### FAQ
 
 Frequently asked questions (R for Windows) [http://cran.wustl.edu/bin/windows/base/rw-FAQ.html](http://cran.wustl.edu/bin/windows/base/rw-FAQ.html)
