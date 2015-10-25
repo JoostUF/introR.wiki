@@ -8,7 +8,7 @@ After installation is complete, there will be two 'R' icons on the desktop (i386
 
 ### Quick test
 
-After clicking the icon to open the program type: `a = 1` or `a <- 1`
+After clicking the icon to open the program type: `a = 1` or `a <- 1`, this assigns the value `1` to variable `a`
 
 R should answer with: `[1] 1`
 
