@@ -1,6 +1,11 @@
 #Installing R
-
+## Windows
 Follow this link to download R: [http://cran.wustl.edu/bin/windows/base/R-3.2.2-win.exe](http://cran.wustl.edu/bin/windows/base/R-3.2.2-win.exe)
+
+## Mac
+
+Program R for mac: visit [https://cran.r-project.org/ ](https://cran.r-project.org/ ) and select “Download R for (Mac) OS X”.
+
 
 Doubleclick to open and install R; you can accept all default settings. 
 
