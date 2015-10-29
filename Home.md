@@ -4,7 +4,7 @@ Follow this link to download R: [http://cran.wustl.edu/bin/windows/base/R-3.2.2-
 
 ## Mac
 
-Program R for mac: visit [https://cran.r-project.org/ ](https://cran.r-project.org/ ) and select “Download R for (Mac) OS X”.
+Program R for mac: visit [https://cran.r-project.org/ ](https://cran.r-project.org/ ) and select “Download R for (Mac) OS X”, and then click to download R-3.2.2.pkg. From 'Finder', click and select 'open'.
 
 
 Doubleclick to open and install R; you can accept all default settings. 
