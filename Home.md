@@ -37,5 +37,5 @@ These are general problems:
 - long paths with spaces: try making a directory 'higher' in the tree (like /Users/Joost/myRfiles on Mac)
 - use of '/' on Windows: if the command doesn't work, try using the backslash, like `C:\myFiles\` 
 
-If `setwd` still doesn't work, you can skip this command all together, and specify file names with the full path (like: `myData = read.csv("E:teaching/2015_acg5075_r/introR/chapter14/dataset.csv")`). If the full path causes problems, try making a folder close to the drive root (like "C:\myRfiles", and load as `myData = read.csv(""C:\myRfiles\dataset.csv")`).
+If `setwd` still doesn't work, you can skip this command all together, and specify file names with the full path (like: `myData = read.csv("E:teaching/2015_acg5075_r/introR/chapter14/dataset.csv")`). If the full path causes problems, try making a folder close to the drive root (like "C:\myRfiles", and load as `myData = read.csv("C:\myRfiles\dataset.csv")`).
 
